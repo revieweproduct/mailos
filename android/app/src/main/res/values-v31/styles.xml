@@ -1,0 +1,18 @@
+<resources>
+    <!-- Android 12+ launch screen: the wing slides in under the fin on a black tile, then the app opens directly. -->
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#E8EAED</item>
+        <item name="android:windowBackground">@color/mailos_surface</item>
+        <item name="android:colorBackground">@color/mailos_surface</item>
+        <item name="android:statusBarColor">@color/mailos_surface</item>
+        <item name="android:navigationBarColor">@color/mailos_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowSplashScreenBackground">@color/mailos_surface</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_mark_animated</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/mailos_icon_background</item>
+        <item name="android:windowSplashScreenAnimationDuration">450</item>
+    </style>
+</resources>
